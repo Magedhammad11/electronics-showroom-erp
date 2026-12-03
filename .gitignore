@@ -1,0 +1,10 @@
+# Local portable toolchain (PHP 8.3 + Composer) — not part of the project
+.tools/
+
+# Signing material and service accounts must never be committed
+*.jks
+*.keystore
+key.properties
+**/fcm*.json
+**/google-services.json
+**/GoogleService-Info.plist
